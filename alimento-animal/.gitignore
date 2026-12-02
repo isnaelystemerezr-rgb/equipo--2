@@ -1,0 +1,69 @@
+# ========================================
+# Carpetas y archivos solicitados
+# ========================================
+# Carpeta para librerías locales (si la vas a usar manualmente)
+lib/
+
+# ========================================
+# Maven
+# ========================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# ========================================
+# IntelliJ IDEA
+# ========================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ========================================
+# Visual Studio Code
+# ========================================
+.vscode/
+
+# ========================================
+# Eclipse (por si acaso)
+# ========================================
+.classpath
+.project
+.settings/
+bin/
+
+# ========================================
+# Archivos compilados y logs de Java
+# ========================================
+*.class
+*.log
+hs_err_pid*
+
+# ========================================
+# Archivos del Sistema Operativo
+# ========================================
+.DS_Store
+Thumbs.db
+
+# ========================================
+# Específicos de tu proyecto (según la imagen)
+# ========================================
+# Base de datos local (parece que usas una carpeta 'bd')
+bd/
+
+# Carpeta de salidas o reportes generados
+salida-recoriido/
+
+# Archivo temporal o de texto suelto
+_mgs.txt
+
+# IMPORTANTE: Si config.properties contiene contraseñas o rutas locales,
+# deberías ignorarlo. Si no, puedes borrar esta línea.
+# config.properties
